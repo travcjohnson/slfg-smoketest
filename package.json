@@ -1,0 +1,10 @@
+{
+  "name": "slfg-smoketest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smallest end-to-end test of the SLFG autonomous engineering workflow.",
+  "scripts": {
+    "start": "npx --yes serve@latest -l 3000 .",
+    "dev": "npx --yes serve@latest -l 3000 ."
+  }
+}
