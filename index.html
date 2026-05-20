@@ -5,10 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Make My Day</title>
     <link rel="stylesheet" href="style.css" />
+    <noscript>
+      <style>
+        #make-my-day {
+          display: none;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
     <main class="container">
-      <h1 id="greeting">Welcome</h1>
+      <div id="greeting-wrap" role="status">
+        <h1 id="greeting">Welcome</h1>
+      </div>
+      <button id="make-my-day" type="button">Make my day</button>
     </main>
     <script src="script.js"></script>
   </body>
